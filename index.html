@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhiteVideo - 操作画面</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>WhiteVideo</h1>
+        <div id="mode" class="mode mode-idle">待機中</div>
+        <div class="controls">
+          <button id="open-output">出力ウィンドウを開く</button>
+          <button id="clear-all">全消去</button>
+        </div>
+      </header>
+      <canvas id="preview"></canvas>
+      <p class="hint">
+        人差し指を立てて少し静止: 描画開始 / 小指を立てて少し静止: 触れた線を消去 / グー: つかんだ周辺＋繋がった線だけ移動
+      </p>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
